@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Neon Prom Diaries</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TITLE -->
+<div id="title">
+  <h1>NEON PROM DIARIES</h1>
+  <p>WESTWOOD HIGH</p>
+  <button onclick="Game.start()">ENTER WESTWOOD</button>
+  <button onclick="Game.load()">LOAD</button>
+  <button onclick="Game.reset()">RESET</button>
+</div>
+
+<!-- GAME -->
+<div id="game">
+
+  <div id="hud">
+    <div id="stats"></div>
+    <div id="route"></div>
+  </div>
+
+  <div id="scene"></div>
+  <div id="choices"></div>
+
+  <div id="phone">
+    <div class="ph-title">📱 PHONE</div>
+    <div id="msgs"></div>
+  </div>
+
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
